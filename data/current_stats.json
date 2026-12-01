@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-11-29T05:32:54.633Z",
+  "timestamp": "2026-12-01T14:10:37.862Z",
   "user": {
     "nickname": "Hessel",
     "avatar": "https://cdn-static.sspai.com/ui/otter_avatar_placeholder_240511.png",
     "slug": "cemq1hts",
     "created_at": 1485946514,
     "liked_count": 336,
-    "article_view_count": 245914,
+    "article_view_count": 246322,
     "article_count": 5,
     "user_reward_badges": [
       {
@@ -5465,7 +5465,7 @@
             "author": {
               "id": 0,
               "slug": "nicholaszhang",
-              "avatar": "https://cdnfile.sspai.com/2023/09/18/e51ad229cc27f89942735db3be0dca9f.gif",
+              "avatar": "https://cdnfile.sspai.com/2026/12/01/6a71e5c6980b1b8e29c4bd7b5207984f.jpg",
               "nickname": "张奕源Nick",
               "user_flags": [
                 {
@@ -6407,7 +6407,7 @@
             "author": {
               "id": 0,
               "slug": "nicholaszhang",
-              "avatar": "https://cdnfile.sspai.com/2023/09/18/e51ad229cc27f89942735db3be0dca9f.gif",
+              "avatar": "https://cdnfile.sspai.com/2026/12/01/6a71e5c6980b1b8e29c4bd7b5207984f.jpg",
               "nickname": "张奕源Nick",
               "user_flags": [
                 {
@@ -9444,7 +9444,7 @@
             "author": {
               "id": 0,
               "slug": "nicholaszhang",
-              "avatar": "https://cdnfile.sspai.com/2023/09/18/e51ad229cc27f89942735db3be0dca9f.gif",
+              "avatar": "https://cdnfile.sspai.com/2026/12/01/6a71e5c6980b1b8e29c4bd7b5207984f.jpg",
               "nickname": "张奕源Nick",
               "user_flags": [
                 {
@@ -10510,7 +10510,7 @@
             },
             "created_at": 1577850621,
             "banner": "article/244c9f2a-8a68-b181-abdf-711bfbf2ee16.jpg",
-            "summary": "记录喝了多少水不是终极目的，只是辅助喝水的一种手段，起到提��的作用罢了，而多喝水、喝好水才是我们要追求的。",
+            "summary": "记录喝了多少水不是终极目的，只是辅助喝水的一种手段，起到提醒的作用罢了，而多喝水、喝好水才是我们要追求的。",
             "tags": [
               "健康",
               "生活方式"
@@ -11306,7 +11306,7 @@
             },
             "created_at": 1572948214,
             "banner": "article/2834f85d-7508-a65a-0a64-132ab40fafac.jpg",
-            "summary": "看书的时候一边听��到底是更专心还是会分心？无论是学习还是工作，我���都需要足够的专注时间，问题在于，我们如何确保调整自己的注意力放在主要目标上？",
+            "summary": "看书的时候一���听歌到底是更专心还是会分心？无论是学习还是工作，我们都需要足够的专注时间，问题在于，我们如何确保调整自己的注意力放在主要目标上？",
             "tags": [
               "技巧",
               "生活方式"
@@ -17956,7 +17956,7 @@
     {
       "id": 106898,
       "title": "从 FARS 出发，聊聊 AI 如何改写科研与工作流",
-      "views": 5212,
+      "views": 5231,
       "likes": 4,
       "comments": 0,
       "created_at": 1772782373,
@@ -17969,7 +17969,7 @@
     {
       "id": 104232,
       "title": "借 AntiGravity，给个人消费一次「年度盘点」",
-      "views": 38045,
+      "views": 38142,
       "likes": 70,
       "comments": 29,
       "created_at": 1764643711,
@@ -18005,7 +18005,7 @@
     {
       "id": 96151,
       "title": "新的一年，不妨试试自己分析支付宝账单",
-      "views": 59435,
+      "views": 59600,
       "likes": 71,
       "comments": 28,
       "created_at": 1738996270,
@@ -18042,7 +18042,7 @@
     {
       "id": 86747,
       "title": "自我记录、量化与回溯的数字之旅",
-      "views": 85236,
+      "views": 85291,
       "likes": 113,
       "comments": 37,
       "created_at": 1709106003,
@@ -18081,7 +18081,7 @@
     {
       "id": 85355,
       "title": "App+1 | Rond 与世界迷雾：现实世界的塞尔达传说地图册",
-      "views": 57986,
+      "views": 58058,
       "likes": 78,
       "comments": 117,
       "created_at": 1703551973,
@@ -18118,7 +18118,7 @@
     }
   ],
   "totals": {
-    "views": 245914,
+    "views": 246322,
     "likes": 336,
     "comments": 211,
     "article_count": 5
@@ -18139,16 +18139,16 @@
       "id": 106898,
       "title": "从 FARS 出发，聊聊 AI 如何改写科研与工作流",
       "created_at": 1772782373,
-      "ageHours": 6430
+      "ageHours": 6486.6
     },
     "recentGrowth": {
-      "hours": 23.84,
-      "from": "2026-11-26T06:47:21.426Z",
-      "to": "2026-11-27T06:37:31.305Z",
+      "hours": 56.63,
+      "from": "2026-11-29T05:32:54.633Z",
+      "to": "2026-12-01T14:10:37.862Z",
       "articleId": 96151,
       "articleTitle": "新的一年，不妨试试自己分析支付宝账单",
-      "deltaViews": 83,
-      "ratePer24h": 83.6
+      "deltaViews": 165,
+      "ratePer24h": 69.9
     }
   }
 }
