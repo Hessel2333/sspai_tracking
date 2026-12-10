@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-09T09:32:29.569Z",
+  "timestamp": "2026-12-10T12:53:54.866Z",
   "user": {
     "nickname": "Hessel",
     "avatar": "https://cdn-static.sspai.com/ui/otter_avatar_placeholder_240511.png",
     "slug": "cemq1hts",
     "created_at": 1485946514,
     "liked_count": 336,
-    "article_view_count": 247524,
+    "article_view_count": 247703,
     "article_count": 5,
     "user_reward_badges": [
       {
@@ -10405,7 +10405,7 @@
             },
             "created_at": 1577850621,
             "banner": "article/244c9f2a-8a68-b181-abdf-711bfbf2ee16.jpg",
-            "summary": "记录喝了多少水不是终极目的，只是辅助喝水的一种手段，起到提醒的作用罢了，而多喝水、喝好水才是我们要追求的。",
+            "summary": "记录喝了多少水不是终极目的，只是辅助喝水的一种手段，起到提��的作用罢了，而多喝水、喝好水才是我们要追求的。",
             "tags": [
               "健康",
               "生活方式"
@@ -11201,7 +11201,7 @@
             },
             "created_at": 1572948214,
             "banner": "article/2834f85d-7508-a65a-0a64-132ab40fafac.jpg",
-            "summary": "看书的时候一���听歌到底是更专心还是会分心？无论是学习还是工作，我们都需要足够的专注时间，问题在于，我们如何确保调整自己的注意力放在主要目标上？",
+            "summary": "看书的时候一边听��到底是更专心还是会分心？无论是学习还是工作，我���都需要足够的专注时间，问题在于，我们如何确保调整自己的注意力放在主要目标上？",
             "tags": [
               "技巧",
               "生活方式"
@@ -16707,7 +16707,7 @@
           "target_title": "App+1 | Rond 与世界迷雾：现实世界的塞尔达传说地图册",
           "target_id": 375841,
           "target_slug": null,
-          "comment_content": "各位有付费意愿的朋友可以稍等一下下，我跟作者大大私信了这篇文章，他觉得写得很好，可能可以搞一些优惠活动给大家😆。",
+          "comment_content": "各位有付费意愿的朋友可以稍等一下下，我跟作者大大私信了这篇文章，他觉得写得很好，可能可以搞一些��惠活动给大家😆。",
           "type": "article",
           "author": "Hessel",
           "author_slug": "cemq1hts",
@@ -17851,7 +17851,7 @@
     {
       "id": 106898,
       "title": "从 FARS 出发，聊聊 AI 如何改写科研与工作流",
-      "views": 5287,
+      "views": 5295,
       "likes": 4,
       "comments": 0,
       "created_at": 1772782373,
@@ -17864,7 +17864,7 @@
     {
       "id": 104232,
       "title": "借 AntiGravity，给个人消费一次「年度盘点」",
-      "views": 38468,
+      "views": 38518,
       "likes": 70,
       "comments": 29,
       "created_at": 1764643711,
@@ -17900,7 +17900,7 @@
     {
       "id": 96151,
       "title": "新的一年，不妨试试自己分析支付宝账单",
-      "views": 60045,
+      "views": 60121,
       "likes": 71,
       "comments": 28,
       "created_at": 1738996270,
@@ -17937,7 +17937,7 @@
     {
       "id": 86747,
       "title": "自我记录、量化与回溯的数字之旅",
-      "views": 85481,
+      "views": 85500,
       "likes": 113,
       "comments": 37,
       "created_at": 1709106003,
@@ -17968,7 +17968,7 @@
         {
           "nickname": "Sennhei",
           "avatar": "https://cdnfile.sspai.com/2022/04/01/avatar/d78f810ab0ada0c299071a51664cc058.png",
-          "content": "好多软件我也在用，Rond前段时间更新了导出至日历功能我觉得相当好；上面任意一个app我都没信心说到我老的时候还能存活，但是日历app肯定可以，以后不用苹果了日历也能轻松导出，现在所有能在日历显示的类目（睡眠时间，影视记录评分，上下班打卡，每天吃的东西，汽车里程变化等等）我都在日历上记录了，回顾起来更加方便",
+          "content": "好多软件我也在用，Rond前段时间更新了导出至日历功能我觉得相当好；上面任意一个app我都没信心���到我老的时候还能存活，但是日历app肯定可以，以后不用苹果了日历也能轻松导出，现在所有能在日历显示的类目（睡眠时间，影视记录评分，上下班打卡，每天吃的东西，汽车里程变化等等）我都在日历上记录了，回顾起来更加方便",
           "likes": 2
         }
       ]
@@ -17976,7 +17976,7 @@
     {
       "id": 85355,
       "title": "App+1 | Rond 与世界迷雾：现实世界的塞尔达传说地图册",
-      "views": 58243,
+      "views": 58269,
       "likes": 78,
       "comments": 117,
       "created_at": 1703551973,
@@ -18013,7 +18013,7 @@
     }
   ],
   "totals": {
-    "views": 247524,
+    "views": 247703,
     "likes": 336,
     "comments": 211,
     "article_count": 5
@@ -18034,16 +18034,16 @@
       "id": 106898,
       "title": "从 FARS 出发，聊聊 AI 如何改写科研与工作流",
       "created_at": 1772782373,
-      "ageHours": 6674
+      "ageHours": 6701.4
     },
     "recentGrowth": {
-      "hours": 23.8,
-      "from": "2026-12-08T09:44:40.851Z",
-      "to": "2026-12-09T09:32:29.569Z",
+      "hours": 27.36,
+      "from": "2026-12-09T09:32:29.569Z",
+      "to": "2026-12-10T12:53:54.866Z",
       "articleId": 96151,
       "articleTitle": "新的一年，不妨试试自己分析支付宝账单",
-      "deltaViews": 50,
-      "ratePer24h": 50.4
+      "deltaViews": 76,
+      "ratePer24h": 66.7
     }
   }
 }
