@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-22T05:28:45.388Z",
+  "timestamp": "2026-12-23T04:43:38.957Z",
   "user": {
     "nickname": "Hessel",
     "avatar": "https://cdn-static.sspai.com/ui/otter_avatar_placeholder_240511.png",
     "slug": "cemq1hts",
     "created_at": 1485946514,
     "liked_count": 336,
-    "article_view_count": 249357,
+    "article_view_count": 249530,
     "article_count": 5,
     "user_reward_badges": [
       {
@@ -9181,7 +9181,7 @@
             },
             "created_at": 1590733224,
             "banner": "2020/05/24/6670bb233a7754eba6dfed1ec024aacd.jpg",
-            "summary": "Intro：HHKB是一��被推荐时会有些尴尬的键盘，首要的一个原因，它并不是一把机械键盘，在被提及的大多数时候却在和机械键盘们并列，这很像是在被问及「有哪些全画幅单反相机值得推荐？」的时候，索尼α7系 ...",
+            "summary": "Intro：HHKB是一把被推荐时会有些尴尬的键盘，首要的一个原因，它并不是一把机械键盘，在被提及的大多数时候却在和机械键盘们并列，这很像是在被问及「有哪些全画幅单反相机值得推荐？」的时候，索尼α7系 ...",
             "tags": [
               "评测",
               "键盘"
@@ -17851,7 +17851,7 @@
     {
       "id": 106898,
       "title": "从 FARS 出发，聊聊 AI 如何改写科研与工作流",
-      "views": 5374,
+      "views": 5394,
       "likes": 4,
       "comments": 0,
       "created_at": 1772782373,
@@ -17864,7 +17864,7 @@
     {
       "id": 104232,
       "title": "借 AntiGravity，给个人消费一次「年度盘点」",
-      "views": 38967,
+      "views": 39010,
       "likes": 70,
       "comments": 29,
       "created_at": 1764643711,
@@ -17900,7 +17900,7 @@
     {
       "id": 96151,
       "title": "新的一年，不妨试试自己分析支付宝账单",
-      "views": 60756,
+      "views": 60820,
       "likes": 71,
       "comments": 28,
       "created_at": 1738996270,
@@ -17937,7 +17937,7 @@
     {
       "id": 86747,
       "title": "自我记录、量化与回溯的数字之旅",
-      "views": 85759,
+      "views": 85781,
       "likes": 113,
       "comments": 37,
       "created_at": 1709106003,
@@ -17976,7 +17976,7 @@
     {
       "id": 85355,
       "title": "App+1 | Rond 与世界迷雾：现实世界的塞尔达传说地图册",
-      "views": 58501,
+      "views": 58525,
       "likes": 78,
       "comments": 117,
       "created_at": 1703551973,
@@ -18013,7 +18013,7 @@
     }
   ],
   "totals": {
-    "views": 249357,
+    "views": 249530,
     "likes": 336,
     "comments": 211,
     "article_count": 5
@@ -18034,7 +18034,7 @@
       "id": 106898,
       "title": "从 FARS 出发，聊聊 AI 如何改写科研与工作流",
       "created_at": 1772782373,
-      "ageHours": 6981.9
+      "ageHours": 7005.2
     },
     "recentGrowth": {
       "hours": 25.58,
