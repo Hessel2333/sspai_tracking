@@ -129890,5 +129890,46 @@
         "ratePer24h": 66.1
       }
     }
+  },
+  {
+    "timestamp": "2026-12-25T04:33:43.000Z",
+    "user": {
+      "nickname": "cemq1hts",
+      "avatar": "https://cdn.sspai.com/static/avatar/default.png",
+      "slug": "cemq1hts"
+    },
+    "articles": [],
+    "totals": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "article_count": 0
+    },
+    "health": {
+      "cookie_status": "expired",
+      "api_fallback": true,
+      "errors": [
+        "private-api: Private API returned empty list on first page.",
+        "public-api: unknown error"
+      ]
+    },
+    "cookie_status": "expired",
+    "sampling": {
+      "mode": "sparse",
+      "cron": "30 */6 * * *",
+      "reasons": [
+        "baseline-sparse"
+      ],
+      "latestArticle": null,
+      "recentGrowth": {
+        "hours": 23.25,
+        "from": "2026-12-22T05:28:45.388Z",
+        "to": "2026-12-23T04:43:38.957Z",
+        "articleId": 96151,
+        "articleTitle": "新的一年，不妨试试自己分析支付宝账单",
+        "deltaViews": 64,
+        "ratePer24h": 66.1
+      }
+    }
   }
 ]
