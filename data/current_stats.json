@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T04:33:43.000Z",
+  "timestamp": "2026-12-26T04:30:45.601Z",
   "user": {
     "nickname": "cemq1hts",
     "avatar": "https://cdn.sspai.com/static/avatar/default.png",
@@ -30,13 +30,13 @@
     ],
     "latestArticle": null,
     "recentGrowth": {
-      "hours": 23.25,
-      "from": "2026-12-22T05:28:45.388Z",
-      "to": "2026-12-23T04:43:38.957Z",
-      "articleId": 96151,
-      "articleTitle": "新的一年，不妨试试自己分析支付宝账单",
-      "deltaViews": 64,
-      "ratePer24h": 66.1
+      "hours": 24.09,
+      "from": "2026-12-23T04:43:38.957Z",
+      "to": "2026-12-24T04:48:55.350Z",
+      "articleId": null,
+      "articleTitle": null,
+      "deltaViews": 0,
+      "ratePer24h": 0
     }
   }
 }
